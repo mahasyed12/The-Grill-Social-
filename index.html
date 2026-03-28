@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grill Social | Modern Ordering App</title>
+    <!-- Google Fonts: Outfit for titles, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Dynamic content injected here -->
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="#" class="nav-item active" data-page="home">
+                <i data-lucide="home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#" class="nav-item" data-page="menu">
+                <i data-lucide="utensils-crossed"></i>
+                <span>Menu</span>
+            </a>
+            <a href="#" class="nav-item" data-page="cart">
+                <div class="cart-icon-wrapper">
+                    <i data-lucide="shopping-bag"></i>
+                    <span id="cart-count" class="badge">0</span>
+                </div>
+                <span>Cart</span>
+            </a>
+            <a href="#" class="nav-item" data-page="reservation">
+                <i data-lucide="calendar"></i>
+                <span>Res</span>
+            </a>
+            <a href="#" class="nav-item" data-page="account">
+                <i data-lucide="user"></i>
+                <span>Account</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
